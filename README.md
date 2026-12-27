@@ -2,18 +2,32 @@
 
 Names the process that a copied piece of memory came from, even after the copier exits.
 
-## Score: 8 of 8 checks passed, 0 innocent processes labelled COPY
+## Score: 18 of 22 checks passed, 0 innocent processes labelled COPY
 
 | Check | Expected | Telltale said | Result | Seconds | Proof |
 | --- | --- | --- | --- | --- | --- |
-| Clean machine (Holders) | `none` | `none` | PASS | 12.8 | [output](evidence/clean/holders.txt) |
-| Clean machine (Leftovers) | `none` | `none` and 2 TRACE | PASS | 20.4 | [output](evidence/clean/leftovers.txt) |
-| Copier still running (Holders) | `966 > 1002` | `966 python3 > 1002 python3` | PASS | 12.4 | [output](evidence/running/holders.txt) |
-| Copier still running (Leftovers) | `none` | `none` and 2 TRACE | PASS | 19.4 | [output](evidence/running/leftovers.txt) |
-| Python source, copier gone 1 minute (Holders) | `none` | `none` | PASS | 11.5 | [output](evidence/exited-python-1m/holders.txt) |
-| Python source, copier gone 1 minute (Leftovers) | `972 > gone` | `972 python3 > gone` and 1 TRACE | PASS | 22.2 | [output](evidence/exited-python-1m/leftovers.txt) |
-| Python source, copier gone 10 minutes (Holders) | `none` | `none` | PASS | 12.7 | [output](evidence/exited-python-10m/holders.txt) |
-| Python source, copier gone 10 minutes (Leftovers) | `972 > gone` | `972 python3 > gone` and 1 TRACE | PASS | 21.0 | [output](evidence/exited-python-10m/leftovers.txt) |
+| Clean machine (Holders) | `none` | `none` | PASS | 9.6 | [output](evidence/clean/holders.txt) |
+| Clean machine (Leftovers) | `none` | `none` and 2 TRACE | PASS | 16.4 | [output](evidence/clean/leftovers.txt) |
+| Copier still running (Holders) | `966 > 1002` | `966 python3 > 1002 python3` | PASS | 10.3 | [output](evidence/running/holders.txt) |
+| Copier still running (Leftovers) | `none` | `none` and 2 TRACE | PASS | 17.1 | [output](evidence/running/leftovers.txt) |
+| Python source, copier gone 1 minute (Holders) | `none` | `none` | PASS | 10.3 | [output](evidence/exited-python-1m/holders.txt) |
+| Python source, copier gone 1 minute (Leftovers) | `972 > gone` | `972 python3 > gone` and 1 TRACE | PASS | 17.6 | [output](evidence/exited-python-1m/leftovers.txt) |
+| Python source, copier gone 10 minutes (Holders) | `none` | `none` | PASS | 10.5 | [output](evidence/exited-python-10m/holders.txt) |
+| Python source, copier gone 10 minutes (Leftovers) | `972 > gone` | `972 python3 > gone` and 1 TRACE | PASS | 17.6 | [output](evidence/exited-python-10m/leftovers.txt) |
+| .NET source, copier gone 1 minute, boot 1 (Holders) | `none` | `none` | PASS | 9.2 | [output](evidence/exited-dotnet-1m/holders.txt) |
+| .NET source, copier gone 1 minute, boot 1 (Leftovers) | `966 > gone` | `966 dotnet > gone` | PASS | 18.9 | [output](evidence/exited-dotnet-1m/leftovers.txt) |
+| .NET source, copier gone 1 minute, boot 2 (Holders) | `none` | `none` | PASS | 9.2 | [output](evidence/exited-dotnet-1m-b2/holders.txt) |
+| .NET source, copier gone 1 minute, boot 2 (Leftovers) | `968 > gone` | `968 dotnet > gone` | PASS | 18.7 | [output](evidence/exited-dotnet-1m-b2/leftovers.txt) |
+| .NET source, copier gone 1 minute, boot 3 (Holders) | `none` | `none` | PASS | 9.6 | [output](evidence/exited-dotnet-1m-b3/holders.txt) |
+| .NET source, copier gone 1 minute, boot 3 (Leftovers) | `973 > gone` | `973 dotnet > gone` and 1 TRACE | PASS | 19.0 | [output](evidence/exited-dotnet-1m-b3/leftovers.txt) |
+| .NET source, copier gone 10 minutes, boot 1 (Holders) | `none` | `none` | PASS | 9.9 | [output](evidence/exited-dotnet-10m/holders.txt) |
+| .NET source, copier gone 10 minutes, boot 1 (Leftovers) | `966 > gone` | `none` and 3 TRACE | FAIL | 18.9 | [output](evidence/exited-dotnet-10m/leftovers.txt) |
+| .NET source, copier gone 10 minutes, boot 2 (Holders) | `none` | `none` | PASS | 9.3 | [output](evidence/exited-dotnet-10m-b2/holders.txt) |
+| .NET source, copier gone 10 minutes, boot 2 (Leftovers) | `968 > gone` | `none` and 4 TRACE | FAIL | 17.8 | [output](evidence/exited-dotnet-10m-b2/leftovers.txt) |
+| .NET source, copier gone 10 minutes, boot 3 (Holders) | `none` | `none` | PASS | 9.7 | [output](evidence/exited-dotnet-10m-b3/holders.txt) |
+| .NET source, copier gone 10 minutes, boot 3 (Leftovers) | `973 > gone` | `none` and 4 TRACE | FAIL | 19.0 | [output](evidence/exited-dotnet-10m-b3/leftovers.txt) |
+| .NET source, copier gone 60 minutes, boot 1 (Holders) | `none` | `none` | PASS | 10.6 | [output](evidence/exited-dotnet-60m/holders.txt) |
+| .NET source, copier gone 60 minutes, boot 1 (Leftovers) | `966 > gone` | `none` and 1 TRACE | FAIL | 19.8 | [output](evidence/exited-dotnet-60m/leftovers.txt) |
 
 ## Known misses
 

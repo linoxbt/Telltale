@@ -1,0 +1,18 @@
+{
+  "case": "exited-dotnet-10m",
+  "plugin": "Leftovers",
+  "command": "vol -q -s symbols -p plugins -f samples/exited-dotnet-10m.elf linux.telltale.Leftovers",
+  "expected": "966 > gone",
+  "found": [
+    "none"
+  ],
+  "passed": false,
+  "rows": 3,
+  "false_copies": 0,
+  "seconds": 18.9,
+  "image_sha256": "a25f0b53bccb52ce44cb13b28c5c38d442f987ebf1ea476bbaf3b8f9387f39bd",
+  "plugin_sha256": "7b671f23adff94e8f3de656b43b5f1ca5f6d47e592707e3786f58f2aa91caa74",
+  "volatility": "Volatility 3 Framework 2.28.2",
+  "python": "3.13.18",
+  "recorded_utc": "2026-12-27T21:36:24+00:00"
+}

@@ -10,3 +10,17 @@ running	samples/running.elf	Holders	966>1002
 running	samples/running.elf	Leftovers	none
 exited-python-10m	samples/exited-python-10m.elf	Holders	none
 exited-python-10m	samples/exited-python-10m.elf	Leftovers	972>gone
+exited-dotnet-1m	samples/exited-dotnet-1m.elf	Holders	none
+exited-dotnet-1m	samples/exited-dotnet-1m.elf	Leftovers	966>gone
+exited-dotnet-1m-b2	samples/exited-dotnet-1m-b2.elf	Holders	none
+exited-dotnet-1m-b2	samples/exited-dotnet-1m-b2.elf	Leftovers	968>gone
+exited-dotnet-10m	samples/exited-dotnet-10m.elf	Holders	none
+exited-dotnet-10m	samples/exited-dotnet-10m.elf	Leftovers	966>gone
+exited-dotnet-10m-b2	samples/exited-dotnet-10m-b2.elf	Holders	none
+exited-dotnet-10m-b2	samples/exited-dotnet-10m-b2.elf	Leftovers	968>gone
+exited-dotnet-1m-b3	samples/exited-dotnet-1m-b3.elf	Holders	none
+exited-dotnet-1m-b3	samples/exited-dotnet-1m-b3.elf	Leftovers	973>gone
+exited-dotnet-10m-b3	samples/exited-dotnet-10m-b3.elf	Holders	none
+exited-dotnet-10m-b3	samples/exited-dotnet-10m-b3.elf	Leftovers	973>gone
+exited-dotnet-60m	samples/exited-dotnet-60m.elf	Holders	none
+exited-dotnet-60m	samples/exited-dotnet-60m.elf	Leftovers	966>gone

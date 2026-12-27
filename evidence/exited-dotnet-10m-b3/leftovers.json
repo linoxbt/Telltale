@@ -1,0 +1,51 @@
+
+[
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140726925584560,
+    "Label": "TRACE",
+    "Offset": 2224,
+    "PagesSeen": 35,
+    "SameOffset": 2,
+    "Source": "dotnet",
+    "SourcePID": 973,
+    "Verified": 2,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 102887528882320,
+    "Label": "TRACE",
+    "Offset": 144,
+    "PagesSeen": 26,
+    "SameOffset": 1,
+    "Source": "cron",
+    "SourcePID": 716,
+    "Verified": 2,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140731424578624,
+    "Label": "TRACE",
+    "Offset": 3136,
+    "PagesSeen": 3,
+    "SameOffset": 1,
+    "Source": "python3",
+    "SourcePID": 978,
+    "Verified": 1,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140731335497600,
+    "Label": "TRACE",
+    "Offset": 1920,
+    "PagesSeen": 4,
+    "SameOffset": 1,
+    "Source": "python3",
+    "SourcePID": 986,
+    "Verified": 1,
+    "__children": []
+  }
+]

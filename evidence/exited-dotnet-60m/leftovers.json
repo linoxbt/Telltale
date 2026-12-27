@@ -1,0 +1,15 @@
+
+[
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 111181499436104,
+    "Label": "TRACE",
+    "Offset": 3144,
+    "PagesSeen": 98,
+    "SameOffset": 1,
+    "Source": "fwupd",
+    "SourcePID": 1075,
+    "Verified": 1,
+    "__children": []
+  }
+]

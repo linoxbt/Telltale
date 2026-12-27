@@ -1,0 +1,18 @@
+{
+  "case": "exited-dotnet-1m-b2",
+  "plugin": "Holders",
+  "command": "vol -q -s symbols -p plugins -f samples/exited-dotnet-1m-b2.elf linux.telltale.Holders",
+  "expected": "none",
+  "found": [
+    "none"
+  ],
+  "passed": true,
+  "rows": 0,
+  "false_copies": 0,
+  "seconds": 9.2,
+  "image_sha256": "28c2bb0df181e393dc4d122ac815a777b39a8812d1a179252bc75165816ab10a",
+  "plugin_sha256": "7b671f23adff94e8f3de656b43b5f1ca5f6d47e592707e3786f58f2aa91caa74",
+  "volatility": "Volatility 3 Framework 2.28.2",
+  "python": "3.13.18",
+  "recorded_utc": "2026-12-27T21:34:47+00:00"
+}

@@ -1,0 +1,39 @@
+
+[
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140731936012464,
+    "Label": "TRACE",
+    "Offset": 2224,
+    "PagesSeen": 38,
+    "SameOffset": 2,
+    "Source": "dotnet",
+    "SourcePID": 966,
+    "Verified": 2,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140723578674176,
+    "Label": "TRACE",
+    "Offset": 3072,
+    "PagesSeen": 2,
+    "SameOffset": 1,
+    "Source": "python3",
+    "SourcePID": 970,
+    "Verified": 1,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140725295275136,
+    "Label": "TRACE",
+    "Offset": 3200,
+    "PagesSeen": 3,
+    "SameOffset": 1,
+    "Source": "python3",
+    "SourcePID": 978,
+    "Verified": 1,
+    "__children": []
+  }
+]

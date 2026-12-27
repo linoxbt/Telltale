@@ -3,9 +3,13 @@
   "running": "Copier still running",
   "exited-python-1m": "Python source, copier gone 1 minute",
   "exited-python-10m": "Python source, copier gone 10 minutes",
-  "exited-dotnet-1m": ".NET source, copier gone 1 minute",
-  "exited-dotnet-10m": ".NET source, copier gone 10 minutes",
-  "exited-dotnet-60m": ".NET source, copier gone 60 minutes",
+  "exited-dotnet-1m": ".NET source, copier gone 1 minute, boot 1",
+  "exited-dotnet-1m-b2": ".NET source, copier gone 1 minute, boot 2",
+  "exited-dotnet-1m-b3": ".NET source, copier gone 1 minute, boot 3",
+  "exited-dotnet-10m": ".NET source, copier gone 10 minutes, boot 1",
+  "exited-dotnet-10m-b2": ".NET source, copier gone 10 minutes, boot 2",
+  "exited-dotnet-10m-b3": ".NET source, copier gone 10 minutes, boot 3",
+  "exited-dotnet-60m": ".NET source, copier gone 60 minutes, boot 1",
   "pressure": ".NET source, heavy memory use after the copy",
   "debugger": "A debugger made the copy"
 }

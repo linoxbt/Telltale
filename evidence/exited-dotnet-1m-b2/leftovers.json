@@ -1,0 +1,15 @@
+
+[
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 129835210950736,
+    "Label": "COPY",
+    "Offset": 2224,
+    "PagesSeen": 40,
+    "SameOffset": 9,
+    "Source": "dotnet",
+    "SourcePID": 968,
+    "Verified": 11,
+    "__children": []
+  }
+]

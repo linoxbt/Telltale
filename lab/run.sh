@@ -4,7 +4,7 @@
 # TAG=b2 lab/run.sh SCENARIO     saves under <name>-b2, so repeat boots do not overwrite each other
 set -euo pipefail
 cd "$(dirname "$0")/.."
-scenario=$1; work=lab/build/$scenario
+scenario=$1; work=lab/build/$scenario${TAG:+-$TAG}  # tagged boots can run side by side
 release=https://cloud-images.ubuntu.com/releases/noble/release-20261017
 release=$release/ubuntu-24.04-server-cloudimg-amd64.img
 mkdir -p "$work/seed" samples lab/build
