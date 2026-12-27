@@ -1,0 +1,6 @@
+# case<TAB>image<TAB>plugin<TAB>expected     PIDs come from evidence/<case>/truth.txt and change every boot
+# expected is SOURCE>COPIER for Holders, SOURCE>gone for Leftovers, or none
+# running	samples/running.elf	Holders	959>965
+# exited-dotnet-1m	samples/exited-dotnet-1m.elf	Leftovers	967>gone
+clean	samples/clean.elf	Holders	none
+clean	samples/clean.elf	Leftovers	none

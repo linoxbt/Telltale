@@ -1,0 +1,80 @@
+# one case-insensitive regular expression per line
+# hype
+revolutionary
+revolutioni[sz]\w*
+game[- ]chang\w+
+groundbreaking
+cutting[- ]edge
+state[- ]of[- ]the[- ]art
+next[- ]gen\w*
+world[- ]class
+best[- ]in[- ]class
+unparalleled
+unprecedented
+blazing(?:ly)?(?: fast)?
+supercharg\w+
+unleash\w*
+transformative
+disrupt\w*
+# filler verbs
+leverag\w+
+utili[sz]\w+
+empower\w*
+streamlin\w+
+delv\w+
+foster\w*
+harness\w*
+elevat\w+
+unlock\w*
+facilitat\w+
+showcas\w+
+underscor\w+
+embark\w*
+# filler adjectives and nouns
+robust(?:ly|ness)?
+seamless(?:ly)?
+comprehensive(?:ly)?
+holistic(?:ally)?
+intuitive(?:ly)?
+powerful
+innovative
+crucial(?:ly)?
+pivotal
+vital
+intricate
+nuanced
+meticulous(?:ly)?
+myriad
+plethora
+tapestry
+landscape
+realm
+synergy
+paradigm
+testament
+journey
+ecosystem
+# stock phrases
+in today's \w+
+in the world of
+it(?:'s| is) (?:important|worth) (?:to note|noting)
+at its core
+at the end of the day
+look no further
+not just \w+, but
+not only
+when it comes to
+let's dive in
+dive into
+deep dive
+in conclusion
+rest assured
+plays? a (?:key|crucial|vital|pivotal) role
+# claims this tool cannot support
+undetectable
+bulletproof
+foolproof
+100% accurate
+AI[- ]powered
+military[- ]grade
+proves? theft
