@@ -4,3 +4,9 @@
 # exited-dotnet-1m	samples/exited-dotnet-1m.elf	Leftovers	967>gone
 clean	samples/clean.elf	Holders	none
 clean	samples/clean.elf	Leftovers	none
+exited-python-1m	samples/exited-python-1m.elf	Holders	none
+exited-python-1m	samples/exited-python-1m.elf	Leftovers	972>gone
+running	samples/running.elf	Holders	966>1002
+running	samples/running.elf	Leftovers	none
+exited-python-10m	samples/exited-python-10m.elf	Holders	none
+exited-python-10m	samples/exited-python-10m.elf	Leftovers	972>gone

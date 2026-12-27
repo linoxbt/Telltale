@@ -1,0 +1,18 @@
+{
+  "case": "running",
+  "plugin": "Leftovers",
+  "command": "vol -q -s symbols -p plugins -f samples/running.elf linux.telltale.Leftovers",
+  "expected": "none",
+  "found": [
+    "none"
+  ],
+  "passed": true,
+  "rows": 2,
+  "false_copies": 0,
+  "seconds": 19.4,
+  "image_sha256": "1ed1fd206098115f1d2ce51b770c4d68dc526b65753e7c9240a06e4348ee6893",
+  "plugin_sha256": "7b671f23adff94e8f3de656b43b5f1ca5f6d47e592707e3786f58f2aa91caa74",
+  "volatility": "Volatility 3 Framework 2.28.2",
+  "python": "3.13.18",
+  "recorded_utc": "2026-12-27T20:13:58+00:00"
+}

@@ -1,0 +1,15 @@
+
+[
+  {
+    "File output": "Disabled",
+    "FirstAddress": 320389120,
+    "Holder": "python3",
+    "HolderPID": 1002,
+    "Label": "COPY",
+    "Pages": 1049,
+    "Source": "python3",
+    "SourcePID": 966,
+    "StrayPointers": 89295,
+    "__children": []
+  }
+]

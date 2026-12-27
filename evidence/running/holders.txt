@@ -1,0 +1,5 @@
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+966	python3	1002	python3	1049	89295	COPY	0x1318c000	Disabled

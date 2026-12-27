@@ -1,0 +1,18 @@
+{
+  "case": "exited-python-10m",
+  "plugin": "Leftovers",
+  "command": "vol -q -s symbols -p plugins -f samples/exited-python-10m.elf linux.telltale.Leftovers",
+  "expected": "972 > gone",
+  "found": [
+    "972 python3 > gone"
+  ],
+  "passed": true,
+  "rows": 2,
+  "false_copies": 0,
+  "seconds": 21.0,
+  "image_sha256": "de5d5fb3068898e2eaee9de2cc25d7a381827fd46267b9805c229a374b3e0a73",
+  "plugin_sha256": "7b671f23adff94e8f3de656b43b5f1ca5f6d47e592707e3786f58f2aa91caa74",
+  "volatility": "Volatility 3 Framework 2.28.2",
+  "python": "3.13.18",
+  "recorded_utc": "2026-12-27T20:15:05+00:00"
+}
