@@ -1,0 +1,4 @@
+LAB-PS     959 bash            /usr/bin/bash /opt/lab/stage.sh
+LAB-PS     965 dotnet          /opt/lab/dotnet/dotnet /opt/lab/worker/Worker.dll
+LAB-PS     970 python3         /usr/bin/python3 /opt/lab/service.py
+LAB-PS     977 python3         /usr/bin/python3 /opt/lab/bystander.py

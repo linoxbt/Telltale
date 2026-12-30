@@ -1,5 +1,5 @@
 {
-  "clean": "Clean machine",
+  "clean": "Clean machine, boot 1",
   "running": "Copier still running",
   "exited-python-1m": "Python source, copier gone 1 minute",
   "exited-python-10m": "Python source, copier gone 10 minutes",
@@ -14,5 +14,7 @@
   "debugger": "A debugger made the copy",
   "before": ".NET source, before the copy, boot 1",
   "before-b2": ".NET source, before the copy, boot 2",
-  "before-b3": ".NET source, before the copy, boot 3"
+  "before-b3": ".NET source, before the copy, boot 3",
+  "clean-b2": "Clean machine, boot 2",
+  "clean-b3": "Clean machine, boot 3"
 }

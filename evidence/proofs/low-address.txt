@@ -1,0 +1,215 @@
+Rows Holders printed for each capture. Scratch: LOW = 0x10000. Real: LOW = 1 << 32.
+Full output of both runs for every capture follows the table.
+
+capture                       scratch     real
+before                              0        0
+clean                               0        0
+debugger                            0        0
+exited-dotnet-10m                   0        0
+exited-dotnet-1m                    0        0
+exited-dotnet-60m                   0        0
+exited-python-10m                   1        0
+exited-python-1m                    2        0
+pressure                            0        0
+running                             7        1
+before-b2                           1        0
+exited-dotnet-10m-b2                0        0
+exited-dotnet-1m-b2                 2        0
+before-b3                           4        0
+exited-dotnet-10m-b3                4        0
+exited-dotnet-1m-b3                 4        0
+
+$ vol -f samples/before.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/before.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/clean.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/clean.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/debugger.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/debugger.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-10m.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-10m.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-1m.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-1m.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-60m.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-60m.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-python-10m.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+972	python3	977	python3	1	5	TRACE	0x2f31c000	Disabled
+
+$ vol -f samples/exited-python-10m.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-python-1m.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+972	python3	1	systemd	1	6	TRACE	0x61372be2d000	Disabled
+972	python3	977	python3	1	5	TRACE	0x2f31c000	Disabled
+
+$ vol -f samples/exited-python-1m.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/pressure.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/pressure.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/running.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+966	python3	1002	python3	1120	103286	COPY	0x1318b000	Disabled
+1002	python3	1	systemd	3	25	TRACE	0x60530ae50000	Disabled
+1002	python3	716	dbus-daemon	3	22	TRACE	0x603450337000	Disabled
+1002	python3	484	systemd-resolve	1	25	TRACE	0x5d1a0dc7f000	Disabled
+1002	python3	962	dotnet	1	25	TRACE	0x625479c08000	Disabled
+1002	python3	966	python3	1	25	TRACE	0x17b64000	Disabled
+1002	python3	971	python3	1	25	TRACE	0x14477000	Disabled
+
+$ vol -f samples/running.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+966	python3	1002	python3	1049	89295	COPY	0x1318c000	Disabled
+
+$ vol -f samples/before-b2.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+792	unattended-upgr	350	multipathd	1	4	TRACE	0x7a5db92ce000	Disabled
+
+$ vol -f samples/before-b2.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-10m-b2.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-10m-b2.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-1m-b2.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+975	python3	792	unattended-upgr	1	5	TRACE	0x75c1d3a3e000	Disabled
+975	python3	971	python3	1	5	TRACE	0x768f26460000	Disabled
+
+$ vol -f samples/exited-dotnet-1m-b2.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/before-b3.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+978	python3	1	systemd	7	57	TRACE	0x5ab1ad88f000	Disabled
+986	python3	1	systemd	2	9	TRACE	0x5ab1ad6fa000	Disabled
+978	python3	372	systemd-udevd	1	4	TRACE	0x61f0e5564000	Disabled
+986	python3	973	dotnet	1	21	TRACE	0x70fa88cec000	Disabled
+
+$ vol -f samples/before-b3.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-10m-b3.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+978	python3	1	systemd	7	57	TRACE	0x5ab1ad88f000	Disabled
+986	python3	1	systemd	2	9	TRACE	0x5ab1ad6fa000	Disabled
+978	python3	372	systemd-udevd	1	4	TRACE	0x61f0e5564000	Disabled
+986	python3	973	dotnet	1	21	TRACE	0x70fa88cec000	Disabled
+
+$ vol -f samples/exited-dotnet-10m-b3.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+$ vol -f samples/exited-dotnet-1m-b3.elf linux.telltale.Holders   (scratch, LOW = 0x10000)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output
+
+978	python3	1	systemd	4	36	TRACE	0x5ab1ad89c000	Disabled
+986	python3	1	systemd	2	9	TRACE	0x5ab1ad6fa000	Disabled
+978	python3	372	systemd-udevd	1	4	TRACE	0x61f0e5564000	Disabled
+986	python3	973	dotnet	1	26	TRACE	0x70fa88cec000	Disabled
+
+$ vol -f samples/exited-dotnet-1m-b3.elf linux.telltale.Holders   (real plugin)
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	HolderPID	Holder	Pages	StrayPointers	Label	FirstAddress	File output

@@ -9,10 +9,10 @@
   "passed": true,
   "rows": 0,
   "false_copies": 0,
-  "seconds": 10.7,
+  "seconds": 9.7,
   "image_sha256": "e85a5035c1182367b0e975194796a1b4959923d6f51569f7ad59eeb3735e6c10",
   "plugin_sha256": "7b671f23adff94e8f3de656b43b5f1ca5f6d47e592707e3786f58f2aa91caa74",
   "volatility": "Volatility 3 Framework 2.28.2",
   "python": "3.13.18",
-  "recorded_utc": "2026-12-30T01:35:10+00:00"
+  "recorded_utc": "2026-12-30T02:09:42+00:00"
 }

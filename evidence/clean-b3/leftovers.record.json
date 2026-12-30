@@ -1,0 +1,18 @@
+{
+  "case": "clean-b3",
+  "plugin": "Leftovers",
+  "command": "vol -q -s symbols -p plugins -f samples/clean-b3.elf linux.telltale.Leftovers",
+  "expected": "none",
+  "found": [
+    "none"
+  ],
+  "passed": true,
+  "rows": 2,
+  "false_copies": 0,
+  "seconds": 17.7,
+  "image_sha256": "6fec869438f153b379ae57c34c2b9a71f6d44d038751cd947d8896cfe6d771c9",
+  "plugin_sha256": "7b671f23adff94e8f3de656b43b5f1ca5f6d47e592707e3786f58f2aa91caa74",
+  "volatility": "Volatility 3 Framework 2.28.2",
+  "python": "3.13.18",
+  "recorded_utc": "2026-12-30T01:56:06+00:00"
+}
