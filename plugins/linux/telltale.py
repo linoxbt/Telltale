@@ -1,5 +1,6 @@
-# This file is Copyright 2026 <YOUR NAME> and licensed under the Volatility Software License 1.0
+# This file is Copyright 2026 Lino and licensed under the Volatility Software License 1.0
 # which is available at https://www.volatilityfoundation.org/license/vsl-v1.0
+# Donated under Volatility Foundation, Inc. Individual Contributor Licensing Agreement
 """Telltale: find memory that was copied out of one process and name the process it came from.
 
 Every process is loaded at random addresses. A copy of its memory keeps pointers that only make

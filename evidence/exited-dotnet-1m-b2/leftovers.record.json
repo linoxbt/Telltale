@@ -9,10 +9,10 @@
   "passed": true,
   "rows": 1,
   "false_copies": 0,
-  "seconds": 22.2,
+  "seconds": 20.1,
   "image_sha256": "28c2bb0df181e393dc4d122ac815a777b39a8812d1a179252bc75165816ab10a",
-  "plugin_sha256": "7b671f23adff94e8f3de656b43b5f1ca5f6d47e592707e3786f58f2aa91caa74",
+  "plugin_sha256": "16e2752ca757bb7677c54dbdd0b283e923bbbd031d1dd437a2429447b0b0d443",
   "volatility": "Volatility 3 Framework 2.28.2",
   "python": "3.13.18",
-  "recorded_utc": "2026-12-30T02:01:06+00:00"
+  "recorded_utc": "2026-12-30T11:23:38+00:00"
 }
