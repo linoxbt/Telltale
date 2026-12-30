@@ -1,0 +1,6 @@
+# vol -q -s symbols -f samples/debugger.elf linux.pagecache.Files, rows for gdb's files and the core it wrote
+SuperblockAddr	MountPoint	Device	InodeNum	InodeAddr	FileType	InodePages	CachedPages	FileMode	AccessTime	ModificationTime	ChangeTime	FilePath	InodeSize
+0x88cb81ee1800	/	253:1	86119	0x88cb860d2ac8	REG	115297	4106	-rw-r--r--	2026-12-30 01:28:29.205000 UTC	2026-12-30 01:28:29.206000 UTC	2026-12-30 01:28:29.206000 UTC	/tmp/core.969	472254104
+0x88cb81ee1800	/	253:1	85704	0x88cb85c28a68	REG	2	2	-rwxr-xr-x	2026-12-30 01:27:49.000000 UTC	2026-02-05 01:58:28.000000 UTC	2026-12-30 01:27:54.282000 UTC	/usr/bin/gdb-add-index	4627
+0x88cb81ee1800	/	253:1	85703	0x88cb85b26f68	REG	2178	2178	-rwxr-xr-x	2026-12-30 01:28:22.918000 UTC	2026-02-05 01:58:28.000000 UTC	2026-12-30 01:27:54.281000 UTC	/usr/bin/gdb	8920528
+0x88cb81ee1800	/	253:1	85702	0x88cb85b253a8	REG	1	1	-rwxr-xr-x	2026-12-30 01:28:22.688000 UTC	2026-02-05 01:58:28.000000 UTC	2026-12-30 01:27:54.279000 UTC	/usr/bin/gcore	3511

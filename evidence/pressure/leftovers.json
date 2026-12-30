@@ -1,0 +1,15 @@
+
+[
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140724977963472,
+    "Label": "TRACE",
+    "Offset": 464,
+    "PagesSeen": 15,
+    "SameOffset": 1,
+    "Source": "systemd",
+    "SourcePID": 1,
+    "Verified": 1,
+    "__children": []
+  }
+]

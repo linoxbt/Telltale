@@ -17,10 +17,11 @@ cp -rL "$root"/host/fxr/8.* "$s/dotnet/host/fxr/"
 cp -rL "$root"/shared/Microsoft.NETCore.App/8.* "$s/dotnet/shared/Microsoft.NETCore.App/"
 cp -r lab/build/worker "$s/"; cp lab/*.py lab/stage.sh "$s/"; echo "$scenario" > "$s/scenario"
 net="none"; printf 'version: 2\nethernets: {}\n' > "$s/network-config"
-if [ "$scenario" = debugger ]; then  # the only scenario that needs the network, to install gdb
-  net="user,model=virtio-net-pci"
-  printf 'version: 2\nethernets:\n  lan:\n    match: {name: "e*"}\n    dhcp4: true\n' \
-    > "$s/network-config"
+if [ "$scenario" = debugger ]; then  # gdb comes from host packages: no VM ever gets a network
+  mkdir -p lab/build/debs && cd lab/build/debs
+  ls gdb_*.deb > /dev/null 2>&1 || apt-get download $(apt-cache depends --recurse --no-recommends \
+    --no-suggests --no-conflicts --no-breaks --no-replaces --no-enhances gdb | grep -E '^\w' | sort -u)
+  cd - > /dev/null && cp -r lab/build/debs "$s/"
 fi
 echo "instance-id: $scenario" > "$s/meta-data"
 cat > "$s/user-data" <<'Y'

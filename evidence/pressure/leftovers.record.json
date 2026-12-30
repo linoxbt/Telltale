@@ -1,0 +1,18 @@
+{
+  "case": "pressure",
+  "plugin": "Leftovers",
+  "command": "vol -q -s symbols -p plugins -f samples/pressure.elf linux.telltale.Leftovers",
+  "expected": "967 > gone",
+  "found": [
+    "none"
+  ],
+  "passed": false,
+  "rows": 1,
+  "false_copies": 0,
+  "seconds": 25.4,
+  "image_sha256": "76586c171acdf5a5b131ab501c75ce59da2d12d8880458ac7feeeff271351886",
+  "plugin_sha256": "7b671f23adff94e8f3de656b43b5f1ca5f6d47e592707e3786f58f2aa91caa74",
+  "volatility": "Volatility 3 Framework 2.28.2",
+  "python": "3.13.18",
+  "recorded_utc": "2026-12-30T01:34:46+00:00"
+}

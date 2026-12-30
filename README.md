@@ -2,7 +2,7 @@
 
 Names the process that a copied piece of memory came from, even after the copier exits.
 
-## Score: 18 of 22 checks passed, 0 innocent processes labelled COPY
+## Score: 24 of 29 checks passed, 0 innocent processes labelled COPY
 
 | Check | Expected | Telltale said | Result | Seconds | Proof |
 | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,13 @@ Names the process that a copied piece of memory came from, even after the copier
 | .NET source, copier gone 10 minutes, boot 3 (Leftovers) | `973 > gone` | `none` and 4 TRACE | FAIL | 19.0 | [output](evidence/exited-dotnet-10m-b3/leftovers.txt) |
 | .NET source, copier gone 60 minutes, boot 1 (Holders) | `none` | `none` | PASS | 10.6 | [output](evidence/exited-dotnet-60m/holders.txt) |
 | .NET source, copier gone 60 minutes, boot 1 (Leftovers) | `966 > gone` | `none` and 1 TRACE | FAIL | 19.8 | [output](evidence/exited-dotnet-60m/leftovers.txt) |
+| .NET source, heavy memory use after the copy (Holders) | `none` | `none` | PASS | 10.4 | [output](evidence/pressure/holders.txt) |
+| .NET source, heavy memory use after the copy (Leftovers) | `967 > gone` | `none` and 1 TRACE | FAIL | 25.4 | [output](evidence/pressure/leftovers.txt) |
+| A debugger made the copy (Holders) | `none` | `none` | PASS | 10.7 | [output](evidence/debugger/holders.txt) |
+| A debugger made the copy (Leftovers) | `969 > gone` | `969 dotnet > gone` and 2 TRACE | PASS | 50.8 | [output](evidence/debugger/leftovers.txt) |
+| .NET source, before the copy, boot 1 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 25.3 | [output](evidence/before/leftovers.txt) |
+| .NET source, before the copy, boot 2 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 25.1 | [output](evidence/before-b2/leftovers.txt) |
+| .NET source, before the copy, boot 3 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 25.1 | [output](evidence/before-b3/leftovers.txt) |
 
 ## Known misses
 

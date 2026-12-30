@@ -1,0 +1,5 @@
+LAB-PS     961 bash            /usr/bin/bash /opt/lab/stage.sh
+LAB-PS     967 dotnet          /opt/lab/dotnet/dotnet /opt/lab/worker/Worker.dll
+LAB-PS     971 python3         /usr/bin/python3 /opt/lab/service.py
+LAB-PS     976 python3         /usr/bin/python3 /opt/lab/bystander.py
+LAB-TRUTH copier=1003 source=967 read=112881664 mode=exit

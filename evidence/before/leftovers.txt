@@ -1,0 +1,6 @@
+Volatility 3 Framework 2.28.2
+
+SourcePID	Source	PagesSeen	Verified	SameOffset	Offset	Label	FirstSourceAddress	File output
+
+970	python3	2	1	1	0xc00	TRACE	0x7ffcc2eb1c00	Disabled
+978	python3	4	1	1	0xc80	TRACE	0x7ffd293c5c80	Disabled

@@ -21,7 +21,9 @@ case "$(cat $L/scenario)" in
     sleep 450; snap exited-dotnet-10m
     sleep 2900; snap exited-dotnet-60m ;;
   pressure) python3 $L/copier.py exit Worker.dll; python3 $L/churn.py; sleep 20; snap pressure ;;
-  debugger) apt-get update -q && apt-get install -y -q gdb
+  debugger) cd $L/debs  # install only what the image lacks, so no installed package changes
+    dpkg -i $(for f in *.deb; do dpkg -s "${f%%_*}" > /dev/null 2>&1 || echo "$f"; done) > /dev/null
+    cd /
     gcore -o /tmp/core "$(pgrep -f $L/worker/Worker.dll | head -1)"; sleep 60; snap debugger ;;
 esac
 say DONE

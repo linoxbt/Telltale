@@ -1,0 +1,27 @@
+
+[
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140728591703616,
+    "Label": "TRACE",
+    "Offset": 3648,
+    "PagesSeen": 4,
+    "SameOffset": 1,
+    "Source": "python3",
+    "SourcePID": 971,
+    "Verified": 1,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FirstSourceAddress": 140736859684224,
+    "Label": "TRACE",
+    "Offset": 3456,
+    "PagesSeen": 2,
+    "SameOffset": 1,
+    "Source": "python3",
+    "SourcePID": 975,
+    "Verified": 1,
+    "__children": []
+  }
+]

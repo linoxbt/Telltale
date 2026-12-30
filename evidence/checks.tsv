@@ -24,3 +24,10 @@ exited-dotnet-10m-b3	samples/exited-dotnet-10m-b3.elf	Holders	none
 exited-dotnet-10m-b3	samples/exited-dotnet-10m-b3.elf	Leftovers	973>gone
 exited-dotnet-60m	samples/exited-dotnet-60m.elf	Holders	none
 exited-dotnet-60m	samples/exited-dotnet-60m.elf	Leftovers	966>gone
+before	samples/before.elf	Leftovers	none
+before-b2	samples/before-b2.elf	Leftovers	none
+before-b3	samples/before-b3.elf	Leftovers	none
+pressure	samples/pressure.elf	Holders	none
+pressure	samples/pressure.elf	Leftovers	967>gone
+debugger	samples/debugger.elf	Holders	none
+debugger	samples/debugger.elf	Leftovers	969>gone

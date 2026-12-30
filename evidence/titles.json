@@ -11,5 +11,8 @@
   "exited-dotnet-10m-b3": ".NET source, copier gone 10 minutes, boot 3",
   "exited-dotnet-60m": ".NET source, copier gone 60 minutes, boot 1",
   "pressure": ".NET source, heavy memory use after the copy",
-  "debugger": "A debugger made the copy"
+  "debugger": "A debugger made the copy",
+  "before": ".NET source, before the copy, boot 1",
+  "before-b2": ".NET source, before the copy, boot 2",
+  "before-b3": ".NET source, before the copy, boot 3"
 }
