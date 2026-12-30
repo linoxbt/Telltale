@@ -2,9 +2,12 @@
 
 | Situation | Result |
 | --- | --- |
+| Leftovers 10 minutes or more after the copy, .NET source | MISS |
+| Heavy memory use soon after the copy | MISS |
 | The source process has exited too | MISS |
 | The copy was encrypted or compressed | MISS |
 | Naming the copier after it has exited | MISS |
+| A second kernel version, Java or Node as the source | NOT TESTED |
 
 ## Check a row yourself
 

@@ -3,7 +3,7 @@ export PATH := $(CURDIR)/.venv/bin:$(PATH)
 KERNEL := Ubuntu_6.8.0-147-generic_6.8.0-147.147_amd64.json.xz
 ISF := https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download
 SYMBOLS := $(ISF)/isf-Ubuntu-amd64-6.8.0/$(KERNEL)
-RELEASE := https://github.com/OWNER/telltale/releases/download/samples-v1
+RELEASE := https://github.com/linoxbt/Telltale/releases/download/samples-v1
 
 setup:            ## Volatility 3, NumPy and the kernel symbols
 	python3 -m venv .venv
