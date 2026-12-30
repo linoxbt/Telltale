@@ -1,0 +1,68 @@
+Script started on 2026-12-30 17:15:16+00:00 [COMMAND="set -x; date -u; time make score; git status --short | head; make check" <not executed on terminal>]
++ date -u
+Wed Dec 30 17:15:16 UTC 2026
++ make score
+tools/score.sh
+PASS clean Holders expected none found none
+PASS clean Leftovers expected none found none
+PASS clean-b2 Holders expected none found none
+PASS clean-b2 Leftovers expected none found none
+PASS clean-b3 Holders expected none found none
+PASS clean-b3 Leftovers expected none found none
+PASS exited-python-1m Holders expected none found none
+PASS exited-python-1m Leftovers expected 972>gone found ['972 python3 > gone']
+PASS running Holders expected 966>1002 found ['966 python3 > 1002 python3']
+PASS running Leftovers expected none found none
+PASS exited-python-10m Holders expected none found none
+PASS exited-python-10m Leftovers expected 972>gone found ['972 python3 > gone']
+PASS exited-dotnet-1m Holders expected none found none
+PASS exited-dotnet-1m Leftovers expected 966>gone found ['966 dotnet > gone']
+PASS exited-dotnet-1m-b2 Holders expected none found none
+PASS exited-dotnet-1m-b2 Leftovers expected 968>gone found ['968 dotnet > gone']
+PASS exited-dotnet-10m Holders expected none found none
+FAIL exited-dotnet-10m Leftovers expected 966>gone found none
+PASS exited-dotnet-10m-b2 Holders expected none found none
+FAIL exited-dotnet-10m-b2 Leftovers expected 968>gone found none
+PASS exited-dotnet-1m-b3 Holders expected none found none
+PASS exited-dotnet-1m-b3 Leftovers expected 973>gone found ['973 dotnet > gone']
+PASS exited-dotnet-10m-b3 Holders expected none found none
+FAIL exited-dotnet-10m-b3 Leftovers expected 973>gone found none
+PASS exited-dotnet-60m Holders expected none found none
+FAIL exited-dotnet-60m Leftovers expected 966>gone found none
+PASS before Leftovers expected none found none
+PASS before-b2 Leftovers expected none found none
+PASS before-b3 Leftovers expected none found none
+PASS pressure Holders expected none found none
+FAIL pressure Leftovers expected 967>gone found none
+PASS debugger Holders expected none found none
+PASS debugger Leftovers expected 969>gone found ['969 dotnet > gone']
+make: *** [Makefile:20: score] Error 1
+
+real	20m5.539s
+user	16m49.328s
+sys	0m58.175s
++ git status --short
++ head
+ M README.md
+ M evidence/before-b2/leftovers.record.json
+ M evidence/before-b3/leftovers.record.json
+ M evidence/before/leftovers.record.json
+ M evidence/clean-b2/holders.record.json
+ M evidence/clean-b2/leftovers.record.json
+ M evidence/clean-b3/holders.record.json
+ M evidence/clean-b3/leftovers.record.json
+ M evidence/clean/holders.record.json
+ M evidence/clean/leftovers.record.json
++ make check
+ruff check .
+All checks passed!
+ruff format --check .
+19 files already formatted
+pytest -q
+......................................                                   [100%]
+38 passed in 0.14s
+python tools/wording.py
+python tools/scorecard.py --check
+
+Script done on 2026-12-30 17:35:23+00:00 [COMMAND_EXIT_CODE="0"]
+exit 0
