@@ -1,0 +1,155 @@
+P9: a fresh clone from the public GitHub repository and release, on 31 Dec 2026.
+The steps ran one after another in an empty folder. Download progress lines are left out.
+make score exits 1 by design when any check is FAIL; the five FAILs are the known misses.
+
+date: 2026-12-31T18:38:10Z
+$ git clone https://github.com/linoxbt/Telltale
+Cloning into 'Telltale'...
+[exit 0, 0 s]
+$ git log -1 --format=commit %H %s
+commit 077372ae73daf8daed2338b7a4304b14a8038bd7 README: call the results section Evidence
+[exit 0, 0 s]
+$ make setup
+python3 -m venv .venv
+.venv/bin/pip install -q -r requirements-dev.txt
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+mkdir -p symbols/linux
+test -f symbols/linux/Ubuntu_6.8.0-147-generic_6.8.0-147.147_amd64.json.xz || curl -fsSL -o symbols/linux/Ubuntu_6.8.0-147-generic_6.8.0-147.147_amd64.json.xz https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-147-generic_6.8.0-147.147_amd64.json.xz
+[exit 0, 7 s]
+$ make samples
+cd samples && while read -r _ name; do test -f "${name%.zst}" || \
+  { curl -fL -O "https://github.com/linoxbt/Telltale/releases/download/samples-v1/$name" && grep " $name" SHA256SUMS | sha256sum -c - \
+  && zstd -q -d --rm "$name"; }; done < SHA256SUMS
+before-b2.elf.zst: OK
+before-b3.elf.zst: OK
+before.elf.zst: OK
+clean-b2.elf.zst: OK
+clean-b3.elf.zst: OK
+clean.elf.zst: OK
+debugger.elf.zst: OK
+exited-dotnet-10m-b2.elf.zst: OK
+exited-dotnet-10m-b3.elf.zst: OK
+exited-dotnet-10m.elf.zst: OK
+exited-dotnet-1m-b2.elf.zst: OK
+exited-dotnet-1m-b3.elf.zst: OK
+exited-dotnet-1m.elf.zst: OK
+exited-dotnet-60m.elf.zst: OK
+exited-python-10m.elf.zst: OK
+exited-python-1m.elf.zst: OK
+pressure.elf.zst: OK
+running.elf.zst: OK
+[exit 0, 143 s]
+$ ls samples
+SHA256SUMS
+before-b2.elf
+before-b3.elf
+before.elf
+clean-b2.elf
+clean-b3.elf
+clean.elf
+debugger.elf
+exited-dotnet-10m-b2.elf
+exited-dotnet-10m-b3.elf
+exited-dotnet-10m.elf
+exited-dotnet-1m-b2.elf
+exited-dotnet-1m-b3.elf
+exited-dotnet-1m.elf
+exited-dotnet-60m.elf
+exited-python-10m.elf
+exited-python-1m.elf
+pressure.elf
+running.elf
+[exit 0, 0 s]
+$ make score
+tools/score.sh
+PASS clean Holders expected none found none
+PASS clean Leftovers expected none found none
+PASS clean-b2 Holders expected none found none
+PASS clean-b2 Leftovers expected none found none
+PASS clean-b3 Holders expected none found none
+PASS clean-b3 Leftovers expected none found none
+PASS exited-python-1m Holders expected none found none
+PASS exited-python-1m Leftovers expected 972>gone found ['972 python3 > gone']
+PASS running Holders expected 966>1002 found ['966 python3 > 1002 python3']
+PASS running Leftovers expected none found none
+PASS exited-python-10m Holders expected none found none
+PASS exited-python-10m Leftovers expected 972>gone found ['972 python3 > gone']
+PASS exited-dotnet-1m Holders expected none found none
+PASS exited-dotnet-1m Leftovers expected 966>gone found ['966 dotnet > gone']
+PASS exited-dotnet-1m-b2 Holders expected none found none
+PASS exited-dotnet-1m-b2 Leftovers expected 968>gone found ['968 dotnet > gone']
+PASS exited-dotnet-10m Holders expected none found none
+FAIL exited-dotnet-10m Leftovers expected 966>gone found none
+PASS exited-dotnet-10m-b2 Holders expected none found none
+FAIL exited-dotnet-10m-b2 Leftovers expected 968>gone found none
+PASS exited-dotnet-1m-b3 Holders expected none found none
+PASS exited-dotnet-1m-b3 Leftovers expected 973>gone found ['973 dotnet > gone']
+PASS exited-dotnet-10m-b3 Holders expected none found none
+FAIL exited-dotnet-10m-b3 Leftovers expected 973>gone found none
+PASS exited-dotnet-60m Holders expected none found none
+FAIL exited-dotnet-60m Leftovers expected 966>gone found none
+PASS before Leftovers expected none found none
+PASS before-b2 Leftovers expected none found none
+PASS before-b3 Leftovers expected none found none
+PASS pressure Holders expected none found none
+FAIL pressure Leftovers expected 967>gone found none
+PASS debugger Holders expected none found none
+PASS debugger Leftovers expected 969>gone found ['969 dotnet > gone']
+make: *** [Makefile:20: score] Error 1
+[exit 2, 1058 s]
+P9_EXIT 1
+# make score exits 1 by design when any check is FAIL (tools/score.sh); the remaining steps continue
+$ sed -n 5,9p README.md
+[Write-up](docs/WRITEUP.md) · [Method](docs/METHOD.md) ·
+[Memory samples](https://github.com/linoxbt/Telltale/releases/tag/samples-v1) ·
+[Evidence index](evidence/INDEX.md)
+---
+126:**Score: 28 of 33 checks passed, 0 innocent processes labelled COPY**
+$ make check
+21 files already formatted
+pytest -q
+......................................                                   [100%]
+38 passed in 0.13s
+python tools/wording.py
+python tools/scorecard.py --check
+[exit 0]
+$ git status --short
+ M README.md
+ M evidence/before-b2/leftovers.record.json
+ M evidence/before-b3/leftovers.record.json
+ M evidence/before/leftovers.record.json
+ M evidence/clean-b2/holders.record.json
+ M evidence/clean-b2/leftovers.record.json
+ M evidence/clean-b3/holders.record.json
+ M evidence/clean-b3/leftovers.record.json
+ M evidence/clean/holders.record.json
+ M evidence/clean/leftovers.record.json
+ M evidence/debugger/holders.record.json
+ M evidence/debugger/leftovers.record.json
+ M evidence/exited-dotnet-10m-b2/holders.record.json
+ M evidence/exited-dotnet-10m-b2/leftovers.record.json
+ M evidence/exited-dotnet-10m-b3/holders.record.json
+ M evidence/exited-dotnet-10m-b3/leftovers.record.json
+ M evidence/exited-dotnet-10m/holders.record.json
+ M evidence/exited-dotnet-10m/leftovers.record.json
+ M evidence/exited-dotnet-1m-b2/holders.record.json
+ M evidence/exited-dotnet-1m-b2/leftovers.record.json
+ M evidence/exited-dotnet-1m-b3/holders.record.json
+ M evidence/exited-dotnet-1m-b3/leftovers.record.json
+ M evidence/exited-dotnet-1m/holders.record.json
+ M evidence/exited-dotnet-1m/leftovers.record.json
+ M evidence/exited-dotnet-60m/holders.record.json
+ M evidence/exited-dotnet-60m/leftovers.record.json
+ M evidence/exited-python-10m/holders.record.json
+ M evidence/exited-python-10m/leftovers.record.json
+ M evidence/exited-python-1m/holders.record.json
+ M evidence/exited-python-1m/leftovers.record.json
+ M evidence/pressure/holders.record.json
+ M evidence/pressure/leftovers.record.json
+ M evidence/running/holders.record.json
+ M evidence/running/leftovers.record.json
+
+Comparison with the committed records:
+33 records compared, 0 differences in expected, found, passed, false_copies, image_sha256, plugin_sha256, rows.
+Only seconds and recorded_utc differ. No plugin output file (evidence/*/*.txt) changed.
