@@ -8,6 +8,10 @@ Names the process that a copied piece of memory came from, even after the copier
 | --- | --- | --- | --- | --- | --- |
 | Clean machine, boot 1 (Holders) | `none` | `none` | PASS | 18.4 | [output](evidence/clean/holders.txt) |
 | Clean machine, boot 1 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 18.3 | [output](evidence/clean/leftovers.txt) |
+| Clean machine, boot 2 (Holders) | `none` | `none` | PASS | 17.2 | [output](evidence/clean-b2/holders.txt) |
+| Clean machine, boot 2 (Leftovers) | `none` | `none` and 1 TRACE | PASS | 18.1 | [output](evidence/clean-b2/leftovers.txt) |
+| Clean machine, boot 3 (Holders) | `none` | `none` | PASS | 19.2 | [output](evidence/clean-b3/holders.txt) |
+| Clean machine, boot 3 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 18.1 | [output](evidence/clean-b3/leftovers.txt) |
 | Copier still running (Holders) | `966 > 1002` | `966 python3 > 1002 python3` | PASS | 14.6 | [output](evidence/running/holders.txt) |
 | Copier still running (Leftovers) | `none` | `none` and 2 TRACE | PASS | 19.3 | [output](evidence/running/leftovers.txt) |
 | Python source, copier gone 1 minute (Holders) | `none` | `none` | PASS | 13.8 | [output](evidence/exited-python-1m/holders.txt) |
@@ -35,10 +39,31 @@ Names the process that a copied piece of memory came from, even after the copier
 | .NET source, before the copy, boot 1 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 28.0 | [output](evidence/before/leftovers.txt) |
 | .NET source, before the copy, boot 2 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 27.2 | [output](evidence/before-b2/leftovers.txt) |
 | .NET source, before the copy, boot 3 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 24.7 | [output](evidence/before-b3/leftovers.txt) |
-| Clean machine, boot 2 (Holders) | `none` | `none` | PASS | 17.2 | [output](evidence/clean-b2/holders.txt) |
-| Clean machine, boot 2 (Leftovers) | `none` | `none` and 1 TRACE | PASS | 18.1 | [output](evidence/clean-b2/leftovers.txt) |
-| Clean machine, boot 3 (Holders) | `none` | `none` | PASS | 19.2 | [output](evidence/clean-b3/holders.txt) |
-| Clean machine, boot 3 (Leftovers) | `none` | `none` and 2 TRACE | PASS | 18.1 | [output](evidence/clean-b3/leftovers.txt) |
+
+## How to read the table
+
+Each row is one memory capture from a lab machine. The lab logged the right answer before
+Telltale ran on the capture.
+
+- `966 > 1002`: memory from process 966 was found inside process 1002. 966 is the source and
+  1002 holds the copy.
+- `966 > gone`: memory from process 966 was found in memory that no process owns, because the
+  program that copied it has exited.
+- `none`: Telltale labelled nothing COPY on that capture.
+- COPY is a finding. TRACE means a few matching pages, below the threshold. TRACE rows are
+  printed but never count as a finding.
+
+## Run it on your own capture
+
+```
+vol -s symbols -p plugins -f capture.elf linux.telltale.Holders
+vol -s symbols -p plugins -f capture.elf linux.telltale.Leftovers
+```
+
+Holders names a running process that holds a copy of another process's memory. Its row gives
+the source, the holder, and how many of the holder's pages point into the source. Leftovers
+works after the copier has exited. It finds pages nobody owns that point into a live process,
+checks them byte by byte against that process, and names it.
 
 ## Known misses
 
