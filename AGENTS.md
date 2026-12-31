@@ -36,13 +36,14 @@ infected, for anything Telltale itself reports.
 ## README rules
 `README.md` is a scorecard. It is generated from `evidence/` by `tools/scorecard.py`. Do not
 edit it by hand.
-- First screen: name, one sentence, the score, the table of checks.
+- Order: name, one sentence, links, what Telltale is, the problem, what each plugin does, how it
+  works in short, quick start, then the score and the table of checks. Lino chose this order on
+  31 Dec. The opening text lives in `docs/readme_head.md`.
 - Every row: what was tested, what should happen, what Telltale said, PASS or FAIL, seconds,
   link to proof.
 - Known misses are on the page, marked MISS.
-- Not allowed in the README: feature lists, architecture, roadmaps, badges, logos, install
-  essays, adjectives.
-- How it works goes in `docs/METHOD.md`. Why it matters goes in `docs/WRITEUP.md`.
+- Not allowed in the README: roadmaps, badges, logos, adjectives.
+- The full method goes in `docs/METHOD.md`. Why it matters goes in `docs/WRITEUP.md`.
 
 ## Writing rules
 Applies to the README, docs, code comments, docstrings, commit messages, release notes and the

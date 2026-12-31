@@ -11,18 +11,6 @@ Telltale ran on the capture.
 - COPY is a finding. TRACE means a few matching pages, below the threshold. TRACE rows are
   printed but never count as a finding.
 
-## Run it on your own capture
-
-```
-vol -s symbols -p plugins -f capture.elf linux.telltale.Holders
-vol -s symbols -p plugins -f capture.elf linux.telltale.Leftovers
-```
-
-Holders names a running process that holds a copy of another process's memory. Its row gives
-the source, the holder, and how many of the holder's pages point into the source. Leftovers
-works after the copier has exited. It finds pages nobody owns that point into a live process,
-checks them byte by byte against that process, and names it.
-
 ## Known misses
 
 | Situation | Result |
@@ -42,4 +30,16 @@ make samples    # download the captures and check their hashes
 make score      # rerun every check and rebuild this page
 ```
 
-[Method](docs/METHOD.md) · [Write-up](docs/WRITEUP.md) · [Evidence index](evidence/INDEX.md)
+## Documentation
+
+- [docs/METHOD.md](docs/METHOD.md): how both plugins work, every threshold, and how the lab makes
+  each capture.
+- [docs/WRITEUP.md](docs/WRITEUP.md): why this matters, in two pages
+  ([PDF](docs/WRITEUP.pdf)).
+- [evidence/INDEX.md](evidence/INDEX.md): every record, with its command and capture hash.
+- [evidence/proofs/](evidence/proofs/): the byte comparison, how long leftovers last, and the
+  test environment.
+
+## License
+
+Volatility Software License 1.0. See [LICENSE.txt](LICENSE.txt).

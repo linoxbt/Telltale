@@ -28,10 +28,12 @@ def build():
     lines = [
         "# Telltale",
         "",
-        "Names the process that a copied piece of memory came from, even after the copier exits.",
+        (ROOT / "docs/readme_head.md").read_text().strip(),
         "",
-        f"## Score: {passed} of {len(records)} checks passed, "
-        f"{false} innocent processes labelled COPY",
+        "## Scorecard",
+        "",
+        f"**Score: {passed} of {len(records)} checks passed, "
+        f"{false} innocent processes labelled COPY**",
         "",
         "| Check | Expected | Telltale said | Result | Seconds | Proof |",
         "| --- | --- | --- | --- | --- | --- |",
