@@ -23,7 +23,7 @@ a file in `evidence/`, and `make score` rebuilds the page from scratch.
 - [What Telltale does](#what-telltale-does)
 - [How it works](#how-it-works)
 - [Quick start](#quick-start)
-- [Scorecard](#scorecard)
+- [Evidence](#evidence)
 - [How to read the table](#how-to-read-the-table)
 - [Known misses](#known-misses)
 - [Documentation](#documentation)
@@ -56,7 +56,7 @@ Each row Telltale prints names a source process and a label:
   but they are not a finding.
 
 Telltale says memory was copied. It cannot say why. Debuggers and crash reporters copy memory
-too, and the scorecard includes a debugger case to show it.
+too, and the evidence below includes a debugger case to show it.
 
 ## How it works
 

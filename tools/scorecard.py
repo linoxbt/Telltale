@@ -30,7 +30,7 @@ def build():
         "",
         (ROOT / "docs/readme_head.md").read_text().strip(),
         "",
-        "## Scorecard",
+        "## Evidence",
         "",
         f"**Score: {passed} of {len(records)} checks passed, "
         f"{false} innocent processes labelled COPY**",

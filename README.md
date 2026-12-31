@@ -25,7 +25,7 @@ a file in `evidence/`, and `make score` rebuilds the page from scratch.
 - [What Telltale does](#what-telltale-does)
 - [How it works](#how-it-works)
 - [Quick start](#quick-start)
-- [Scorecard](#scorecard)
+- [Evidence](#evidence)
 - [How to read the table](#how-to-read-the-table)
 - [Known misses](#known-misses)
 - [Documentation](#documentation)
@@ -58,7 +58,7 @@ Each row Telltale prints names a source process and a label:
   but they are not a finding.
 
 Telltale says memory was copied. It cannot say why. Debuggers and crash reporters copy memory
-too, and the scorecard includes a debugger case to show it.
+too, and the evidence below includes a debugger case to show it.
 
 ## How it works
 
@@ -121,7 +121,7 @@ make score      # rerun every check and rebuild this page
 The captures come from throwaway Ubuntu 24.04 lab machines. Each machine logged the right answer
 before Telltale ran on its capture.
 
-## Scorecard
+## Evidence
 
 **Score: 28 of 33 checks passed, 0 innocent processes labelled COPY**
 
